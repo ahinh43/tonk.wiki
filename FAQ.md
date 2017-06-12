@@ -31,3 +31,12 @@ You can't atm. This is a server exclusive feature.
 
 ## How can I keep these pesky non team members out of the MPA?
 Contact me to get the MPA locking feature enabled on your server.
+
+## I want to add class roles to my MPA List. How do I go about that?
+Contact me. I will add it into your server.
+
+## Why are all these things locked into contacting you?
+Because I am too lazy to make a Database :P
+
+## Why are you so mean?
+I just am. I'm sorry.
