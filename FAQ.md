@@ -25,3 +25,9 @@ I highly suggest **closing the MPA with !removempa when the MPA finishes. Please
 
 ## Can I get Tonk's code?
 Maybe one day. When I put it up on this repository. 
+
+## I see fancy images above the MPA list on a certain server's mpa channel! How do I get that on mine?
+You can't atm. This is a server exclusive feature.
+
+## How can I keep these pesky non team members out of the MPA?
+Contact me to get the MPA locking feature enabled on your server.
