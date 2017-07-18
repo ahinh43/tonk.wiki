@@ -1,4 +1,4 @@
-## 7/18/2917
+## 7/18/2017
 - Revamped the MPA list using Discord Embed function and clean up the overall list looks
 - Add custom announcements for every server
 
