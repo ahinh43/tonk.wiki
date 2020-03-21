@@ -136,7 +136,7 @@ List of roles that are whitelisted to join private MPAs. Can be an ID or a role 
 ## Default only configurations
 These are only changeable by Bot owners, and is more of a reference guide for developers.
 
-##BE VERY CAREFUL WHEN MODIFYING DEFAULT FLAGS. IT IS HIGHLY RECOMMENDED YOU UNDERSTAND THE SOURCE CODE OF THE BOT BEFORE TOUCHING THESE
+## BE VERY CAREFUL WHEN MODIFYING DEFAULT FLAGS. IT IS HIGHLY RECOMMENDED YOU UNDERSTAND THE SOURCE CODE OF THE BOT BEFORE TOUCHING THESE
 
 These flags are set on the default table only and are used for a variety of functions. Changing these can irreversibly break the bot if not handled correctly. These entries are manually entered into the DB and modifying these flags with the bot CAN and WILL break functionality.
 
