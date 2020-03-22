@@ -1,3 +1,6 @@
+_This needs updating_
+
+
 ## The Bot isn't starting an MPA when I type !startmpa. What gives?
 
 Chances are Tonk doesn't have the right permissions to start an MPA on that channel. Ensure Tonk has permission to **Send and Manage Messages in permissions.** (Tonk will also DM you this same solution when it can't start an MPA due to permissions).
