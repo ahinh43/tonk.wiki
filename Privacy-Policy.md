@@ -34,8 +34,11 @@ This data may be automatically collected by some bots. This data is used to prov
 Tonk stores data of channels with MPA configurations. The following information is collected and stored in a database only accessible by the Bot Owner:
 
 Guild ID
+
 Channel ID
+
 Role IDs that are provided via usage of command
+
 Various other configuration inputs made by usage of commands, such as boolean configuration flags, scheduled events, or event expiration dates.
 
 All other bots currently store all data in memory, and gets cleared out upon termination of the program (either intentionally or unintentionally)
