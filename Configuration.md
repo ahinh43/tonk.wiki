@@ -2,22 +2,20 @@
 
 Tonk is very customizable, and has 2 (3 if you are running the bot yourself) customization layers that you can set up and personalize for your server. The layer goes as following:
 
-Channel > Server  > Default
+Channel > Global > Default
 
-This means whatever configuration you set in the **Channel** will take over what is set in the **Server**, which then takes over what is set in the global **Default**.
+This means whatever configuration you set in the **Channel** will take over what is set in the **Global**, which then takes over what is set in the global **Default**.
 
-Channel variables and server variables are modifiable by users who have the **Administrator** permission in their highest role. The default variable is only modifiable by the user defined as the bot owner in the config file.
-
-Note that currently certain server variables such as MPA expiration is not supported, and while can be written, they will not be used at the moment. Support for server wide configurations like those are coming soon.
+Channel variables and global variables are modifiable by users who have the **Administrator** permission in their highest role. The default variable is only modifiable by the user defined as the bot owner in the config file.
 
 
 # How to use the configuration command
-The configuration command is **!config <show/set/remove> <server/default(Optional)> <configurationflag> <configurationvalue> <channelID(Optional)>**
+The configuration command is **!config <show/set/remove> <global/default(Optional)> <configurationflag> <configurationvalue> <channelID(Optional)>**
 
 Where:
 <show/set/remove> - Operations for the configuration. Show will display the currently set value (if set), set will write the configuration value into the flag, and remove will clear the flag if it is set. Operations are explained below.
 
-<server/default> - Sets the configuration flag at the server or default level. Default only works if the user is configured as the owner of the bot in the configuration file. Dont use this option if you want to set config flag for the channel.
+<global/default> - Sets the configuration flag at the global or default level. Default only works if the user is configured as the owner of the bot in the configuration file. Dont use this option if you want to set config flag for the channel.
 
 <configurationflag> - Name of the configuration flag that you want to set. You can find the flags down below.
 
@@ -44,13 +42,13 @@ Sets the value of the configuration. If the configuration flag does not exist th
 
 ![](https://i.imgur.com/N2SVQ5n.png)
 
-By adding "server" after set and before the config flag you can set the value to apply to the whole server (as long as there isn't any channel configurations applied to that channel)
+By adding "global" after set and before the config flag you can set the value to apply to the whole server (as long as there isn't any channel configurations applied to that channel)
 
 ![](https://i.imgur.com/SSTrAUA.png)
 
 ## remove
 
-Clears the flag from the channel or server. The bot will use the default values defined by the bot owner for any missing flags on the server.
+Clears the flag from the channel or global. The bot will use the default values defined by the bot owner for any missing flags on the server.
 
 ![](https://i.imgur.com/oqBKZkF.png)
 
@@ -59,7 +57,7 @@ Note that if you are using the remove command for a role list (such as mpaManage
 
 ## Configuration Flags
 
-### activeServerSlot
+### activeglobalSlot
 Accepts: Emoji ID
 
 Example: **!config set activeServerSlot <:ka:408397836066095104>**
@@ -68,7 +66,7 @@ Sets the emoji icon shown when a user is on the MPA list.
 Currently only takes custom Emoji IDs. I am currently working on trying to get default emojis to work.
 Additionally, the bot must be able to see/use the emoji otherwise it will break.
 
-### inactiveServerSlot
+### inactiveglobalSlot
 Accepts: Emoji ID
 
 Example: **!config set inactiveServerSlot <:ka:408397836066095104>**
@@ -88,7 +86,7 @@ Start and remove MPAs
 Add and remove custom users, as well as other users
 Open or close mpas to the public
 
-Unlike the default channel > server behavior, roles in the serverwide mpaManagerRoles flag will be granted manager access to all channels in the server.
+Unlike the default channel > global behavior, roles in the globalwide mpaManagerRoles flag will be granted manager access to all channels in the server.
 
 ### embedColor
 Accepts: Hex color
