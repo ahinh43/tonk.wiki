@@ -57,7 +57,7 @@ Note that if you are using the remove command for a role list (such as mpaManage
 
 ## Configuration Flags
 
-### activeglobalSlot
+### activeServerSlot
 Accepts: Emoji ID
 
 Example: **!config set activeServerSlot <:ka:408397836066095104>**
@@ -66,7 +66,7 @@ Sets the emoji icon shown when a user is on the MPA list.
 Currently only takes custom Emoji IDs. I am currently working on trying to get default emojis to work.
 Additionally, the bot must be able to see/use the emoji otherwise it will break.
 
-### inactiveglobalSlot
+### inactiveServerSlot
 Accepts: Emoji ID
 
 Example: **!config set inactiveServerSlot <:ka:408397836066095104>**
